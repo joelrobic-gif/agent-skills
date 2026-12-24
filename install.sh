@@ -9,7 +9,7 @@ put_dir(){ # $1 src dir, $2 dest dir
   if [ -d "$2" ] && [ ! -f "$2/.$SIG" ]; then say "  SKIP $2 (exists, not ours)"; return; fi
   mkdir -p "$2" && cp -R "$1/." "$2/" && touch "$2/.$SIG" && say "  ok   $2"; }
 put_file(){ # $1 src, $2 dest
-  if [ -f "$2" ] && ! cmp -s "$1" "$2" && ! grep -q -E 'video-styles skill|self-learning-agent skill' "$2"; then say "  SKIP $2 (exists, not ours)"; return; fi
+  if [ -f "$2" ] && ! cmp -s "$1" "$2" && ! grep -q -E 'video-styles skill|self-learning-agent skill|film-director skill' "$2"; then say "  SKIP $2 (exists, not ours)"; return; fi
   mkdir -p "$(dirname "$2")" && cp "$1" "$2" && say "  ok   $2"; }
 pointer(){ # $1 file
   mkdir -p "$(dirname "$1")"; touch "$1"
@@ -30,6 +30,9 @@ pointer(){ # $1 file
 - Product launch videos: the `video-shotcraft` skill (Remotion, real page captures, shot cards, Ink Press template).
   Gallery: https://vincentwei1021.github.io/video-shotcraft/library.html . Put final renders in `renders/`.
   Never publish to social platforms unless asked; dry-run first.
+- Film director (Wan 2.2): `/direct <idea>` or "make a video of ...". Follow the `film-director` skill: cinematic
+  prompt, documented settings, render with generate_video.py on a GPU (Higgsfield L40S box, Wan in /workspace),
+  ffprobe the MP4, give path + seed + 2 to 3 tweaks. Confirm before renting a GPU or any heavy render.
 <!-- END agent-skills-bundle -->
 PTR
   say "  ok   $1 (pointer written)"; }

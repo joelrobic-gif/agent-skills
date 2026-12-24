@@ -5,6 +5,7 @@ Two skill packs for Claude Code, Codex and Gemini CLI, plus slash commands for C
 | Pack | What it does | Commands |
 |---|---|---|
 | `skills/video-styles` | Restyles a clip into a motion-graphics look with HTML overlays rendered by headless Chromium and composited by FFmpeg. Source videos are never modified. | `/ui-depth-reveal` `/swiss-grid` `/apple-keynote` `/podcast-split` `/news-broadcast` `/cinematic-trailer` `/whiteboard-explainer` `/glitch-hud` `/retro-vhs` `/new-video-style` |
+| `skills/film-director` | Wan 2.2 film director: turns a plain-English idea into a cinematic prompt, renders it with `generate_video.py` on a 24 GB+ GPU (or a rented Higgsfield L40S) and checks the MP4. | `/direct` |
 | `skills/self-learning-agent` | Saves hard-won workflows as skills, keeps tiered memory, reflects (Reread, Save, Improve), keeps a schedule registry, and puts an approval gate in front of irreversible web actions. | `/learn-skill` `/reflect` `/agent-memory` `/errand` `/agent-schedule` |
 
 `/agent-memory` and `/agent-schedule` carry the `agent-` prefix because Claude Code already has built-in `/memory`
