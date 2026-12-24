@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- Base overlay. Transparent background. All motion is set in seek(t). Copy this file per render. -->
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
+*{box-sizing:border-box}
+.el{position:absolute;will-change:transform,opacity}
+</style></head><body>
+<div id="root"></div>
+<script>
+const LAYER = (location.hash.match(/layer=(\w+)/)||[])[1] || 'front';
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const easeOutCubic=x=>1-Math.pow(1-clamp(x),3);
+const easeInOutCubic=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+// critically damped-ish spring 0..1 (overshoot ~6%)
+const spring=x=>{x=clamp(x,0,1.5);return 1-Math.exp(-6*x)*Math.cos(9*x)};
+// progress of an entry that starts at t0 and lasts d seconds
+const p=(t,t0,d)=>clamp((t-t0)/d);
+const breathe=(t,amp=0.012,period=5)=>1+amp*Math.sin(2*Math.PI*t/period);
+// Example element: replace with the style's layout.
+window.seek = (t) => {
+  // document.getElementById('x').style.transform = `translateY(${(1-easeOutCubic(p(t,0.3,0.5)))*40}px)`;
+};
+</script></body></html>

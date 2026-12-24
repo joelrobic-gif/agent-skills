@@ -1,0 +1,62 @@
+<!doctype html>
+<!-- Reference composition for /news-broadcast. #layer=back draws the studio plate + globe, default draws graphics.
+     Fill COPY below. Tested with scripts/overlay-render.mjs. -->
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:"Roboto Condensed","Arial Narrow",Arial,sans-serif}
+.el{position:absolute}
+#plate{inset:0;background:radial-gradient(120% 70% at 50% 40%,#0B2A6B 0%,#06122B 70%)}
+#globe{left:160px;top:320px;width:760px;height:760px;filter:drop-shadow(0 0 18px rgba(90,160,255,.55))}
+#hdr{left:0;top:0;width:1080px;height:200px;background:linear-gradient(#000a 0,#0000 100%)}
+#live{left:40px;top:100px;background:#D7191F;color:#fff;font-weight:800;font-size:32px;padding:6px 16px;border-radius:6px;letter-spacing:2px}
+#dot{display:inline-block;width:14px;height:14px;border-radius:50%;background:#fff;margin-right:10px;vertical-align:2px}
+#logo{left:200px;top:100px;color:#fff;font-weight:800;font-size:38px;letter-spacing:1px}
+#clock{right:40px;top:98px;color:#fff;font-family:Menlo,Consolas,monospace;font-size:38px;font-weight:700}
+#tab{left:40px;top:1290px;height:70px;width:420px;background:#D7191F;color:#fff;font-weight:800;font-size:34px;display:flex;align-items:center;padding-left:22px;letter-spacing:2px;overflow:hidden;white-space:nowrap}
+#banner{left:40px;top:1360px;height:150px;width:1000px;background:#fff;overflow:hidden}
+#head{position:absolute;left:24px;top:50%;transform:translateY(-50%);width:950px;color:#06122B;font-weight:800;font-size:56px;line-height:1.05}
+#ticker{left:0;top:1530px;width:1080px;height:76px;background:#0A0F1C;overflow:hidden}
+#track{position:absolute;top:0;height:76px;display:flex;align-items:center;white-space:nowrap;color:#E6EDF7;font-size:30px;font-weight:500}
+#track b{color:#FFC400;margin:0 26px}
+</style></head><body>
+<div id="back" style="display:none">
+  <div class="el" id="plate"></div>
+  <svg class="el" id="globe" viewBox="-100 -100 200 200"><g id="g" fill="none" stroke="rgba(120,180,255,.42)" stroke-width=".8"></g></svg>
+</div>
+<div id="front" style="display:none">
+  <div class="el" id="hdr"></div>
+  <div class="el" id="live"><span id="dot"></span>LIVE</div>
+  <div class="el" id="logo"></div>
+  <div class="el" id="clock"></div>
+  <div class="el" id="tab">BREAKING NEWS</div>
+  <div class="el" id="banner"><div id="head"></div></div>
+  <div class="el" id="ticker"><div id="track"></div></div>
+</div>
+<script>
+const COPY = { channel:'NEWS 24', clock:'09:41', headline:'[EDIT] Headline from the clip goes here',
+  ticker:['[EDIT] fact one','[EDIT] fact two','[EDIT] fact three'] };
+try { Object.assign(COPY, JSON.parse(decodeURIComponent((location.hash.match(/copy=([^&]+)/)||[])[1]||'{}'))); } catch(e){}
+const LAYER=(location.hash.match(/layer=(\w+)/)||[])[1]||'front';
+document.getElementById(LAYER==='back'?'back':'front').style.display='block';
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), eo=x=>1-Math.pow(1-clamp(x),3), p=(t,t0,d)=>clamp((t-t0)/d);
+$('logo').textContent=COPY.channel; $('clock').textContent=COPY.clock; $('head').textContent=COPY.headline;
+const item=COPY.ticker.map(s=>`<span>${s}</span><b>●</b>`).join(''); $('track').innerHTML=item.repeat(6);
+let seg=null;
+window.seek=(t)=>{
+  if(LAYER==='back'){
+    const g=$('g'); let s=''; const rot=t*6*Math.PI/180;
+    for(let i=-60;i<=60;i+=20){const r=90*Math.cos(i*Math.PI/180),y=90*Math.sin(i*Math.PI/180);s+=`<ellipse cx="0" cy="${y}" rx="${r}" ry="${r*0.18}"/>`;}
+    for(let k=0;k<6;k++){const a=rot+k*Math.PI/6;s+=`<ellipse cx="0" cy="0" rx="${Math.abs(90*Math.cos(a))}" ry="90"/>`;}
+    g.innerHTML=s+'<circle r="90"/>'; return;
+  }
+  $('hdr').style.transform=`translateY(${(1-eo(p(t,.2,.4)))*-200}px)`;
+  for(const id of ['live','logo','clock']) $(id).style.transform=`translateY(${(1-eo(p(t,.2,.4)))*-200}px)`;
+  $('dot').style.opacity=0.35+0.65*(0.5+0.5*Math.cos(t*2*Math.PI));
+  $('tab').style.width=`${420*eo(p(t,.6,.4))}px`;
+  $('banner').style.width=`${1000*eo(p(t,.9,.5))}px`;
+  $('head').style.opacity=eo(p(t,1.2,.4)); $('head').style.marginTop=`${(1-eo(p(t,1.2,.4)))*20}px`;
+  $('ticker').style.opacity=eo(p(t,1.0,.3));
+  if(seg===null) seg=$('track').scrollWidth/6;
+  $('track').style.left=`${1080-((Math.max(0,t-1.2)*120)%seg)-seg}px`;
+};
+</script></body></html>
