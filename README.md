@@ -23,6 +23,10 @@ creates `~/.agent-memory/` files only if missing, and writes one marked pointer 
 `~/.codex/AGENTS.md` and `~/.gemini/GEMINI.md`. It never overwrites a file it did not create. Re-running it updates
 its own files.
 
+It also installs the command-line tools the Obsidian skills need (`obsidian-headless`, `knap`, `defuddle`) when npm is
+available, and replaces a linked skill in `~/.claude/skills` with a copy when its scripts do not run through a link.
+Run it after the other skills are installed.
+
 ## Requirements for rendering
 
 FFmpeg, Node.js with Playwright and Chromium. Optional: `rembg` (`uv tool install "rembg[cpu,cli]"`) to put text
