@@ -59,6 +59,11 @@ say "Claude Code commands"
 for f in "$SRC"/commands/*.md; do put_file "$f" "$HOME/.claude/commands/$(basename "$f")"; done
 say "Claude Code sub-agents"
 for f in "$SRC"/agents/*.md; do [ -e "$f" ] && put_file "$f" "$HOME/.claude/agents/$(basename "$f")"; done
+say "Claude Code guard for instruction files"
+if command -v node >/dev/null 2>&1; then
+  put_file "$SRC/hooks/protect-md.mjs" "$HOME/.claude/hooks/protect-md.mjs"
+  [ -f "$HOME/.claude/hooks/protect-md.mjs" ] && node "$SRC/hooks/register.mjs"
+else say "  SKIP protect-md (node not found)"; fi
 say "Skill repairs"
 # Some skill scripts compare argv[1] with import.meta.url, so they exit 0 without running when reached through a symlink.
 for l in "$HOME"/.claude/skills/*; do

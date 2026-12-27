@@ -27,6 +27,16 @@ It also installs the command-line tools the Obsidian skills need (`obsidian-head
 available, and replaces a linked skill in `~/.claude/skills` with a copy when its scripts do not run through a link.
 Run it after the other skills are installed.
 
+## Guard for instruction files
+
+`hooks/protect-md.mjs` is a Claude Code hook, registered in `~/.claude/settings.json`. It blocks a Write, Bash or
+PowerShell call that would replace, move or delete an existing `CLAUDE.md`, `CLAUDE.local.md`, `AGENTS.md`, `GEMINI.md`,
+`SKILL.md` or `README.md`, including from inside a shell script being run. Appending and the Edit tool still work. It does
+not see writes made by Python, Node or other programs, or deletion of a whole folder, and it does not cover Codex or
+Gemini CLI. To turn it off, remove the `protect-md.mjs` entry from `~/.claude/settings.json`.
+
+Test: `node --test tests/protect-md.test.mjs`
+
 ## Requirements for rendering
 
 FFmpeg, Node.js with Playwright and Chromium. Optional: `rembg` (`uv tool install "rembg[cpu,cli]"`) to put text
