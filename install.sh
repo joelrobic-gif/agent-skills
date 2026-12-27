@@ -37,6 +37,10 @@ pointer(){ # $1 file
   `higgsfield account status`. If not signed in, do the same task with the matching connector tools (Google Drive, Docs,
   Sheets, Slides, Calendar, Gmail, Higgsfield) and keep the skill's confirmation steps. If no connector covers
   it, say which sign-in is missing. Never ask for a password or token in chat.
+- Protect instruction files: never overwrite an existing CLAUDE.md, AGENTS.md, GEMINI.md, SKILL.md, README.md or other
+  important Markdown file by accident. Read any pasted or generated script before running it, and look for `>`, `cp`,
+  `mv` or `rm` aimed at files that exist. Say what would be lost, then append or merge instead. Replace a whole file only
+  when the user clearly asks for that file to be replaced.
 <!-- END agent-skills-bundle -->
 PTR
   say "  ok   $1 (pointer written)"; }
