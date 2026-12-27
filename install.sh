@@ -33,6 +33,14 @@ pointer(){ # $1 file
 - Film director (Wan 2.2): `/direct <idea>` or "make a video of ...". Follow the `film-director` skill: cinematic
   prompt, documented settings, render with generate_video.py on a GPU (Higgsfield L40S box, Wan in /workspace),
   ffprobe the MP4, give path + seed + 2 to 3 tweaks. Confirm before renting a GPU or any heavy render.
+- Logged-out CLIs: before a `gws-*`, `recipe-*` or `persona-*` skill, check `gws auth status`; before `higgsfield-*`, check
+  `higgsfield account status`. If not signed in, do the same task with the matching connector tools (Google Drive, Docs,
+  Sheets, Slides, Calendar, Gmail, Higgsfield) and keep the skill's confirmation steps. If no connector covers
+  it, say which sign-in is missing. Never ask for a password or token in chat.
+- Protect instruction files: never overwrite an existing CLAUDE.md, AGENTS.md, GEMINI.md, SKILL.md, README.md or other
+  important Markdown file by accident. Read any pasted or generated script before running it, and look for `>`, `cp`,
+  `mv` or `rm` aimed at files that exist. Say what would be lost, then append or merge instead. Replace a whole file only
+  when the user clearly asks for that file to be replaced.
 <!-- END agent-skills-bundle -->
 PTR
   say "  ok   $1 (pointer written)"; }
@@ -51,6 +59,28 @@ say "Claude Code commands"
 for f in "$SRC"/commands/*.md; do put_file "$f" "$HOME/.claude/commands/$(basename "$f")"; done
 say "Claude Code sub-agents"
 for f in "$SRC"/agents/*.md; do [ -e "$f" ] && put_file "$f" "$HOME/.claude/agents/$(basename "$f")"; done
+say "Claude Code guard for instruction files"
+if command -v node >/dev/null 2>&1; then
+  put_file "$SRC/hooks/protect-md.mjs" "$HOME/.claude/hooks/protect-md.mjs"
+  [ -f "$HOME/.claude/hooks/protect-md.mjs" ] && node "$SRC/hooks/register.mjs"
+else say "  SKIP protect-md (node not found)"; fi
+say "Skill repairs"
+# Some skill scripts compare argv[1] with import.meta.url, so they exit 0 without running when reached through a symlink.
+for l in "$HOME"/.claude/skills/*; do
+  [ -L "$l" ] && [ -d "$l" ] || continue
+  hit=$(find "$l/" -name node_modules -prune -o -type f \( -name '*.mjs' -o -name '*.js' -o -name '*.ts' \) -exec grep -l 'import\.meta\.' {} + 2>/dev/null | tr '\n' '\0' | xargs -0 -r grep -l 'process\.argv\[1\]')
+  [ -n "$hit" ] || continue
+  tmp="$l.copy.$$"
+  if cp -RL "$l" "$tmp" && rm "$l" && mv "$tmp" "$l"; then say "  ok   $l (link replaced with a copy)"; else rm -rf "$tmp"; say "  WARN could not repair $l"; fi
+done
+say "Command-line tools for the obsidian skills"
+for pair in ob:obsidian-headless knap:knap defuddle:defuddle; do
+  bin=${pair%%:*}; pkg=${pair#*:}
+  if command -v "$bin" >/dev/null 2>&1; then say "  keep $bin"
+  elif ! command -v npm >/dev/null 2>&1; then say "  SKIP $pkg (npm not found)"
+  elif npm install -g "$pkg" >/dev/null 2>&1; then say "  ok   $pkg"
+  else say "  WARN npm could not install $pkg"; fi
+done
 say "Memory folder (local agents)"
 mkdir -p "$HOME/.agent-memory"
 for f in core projects learnings-log schedules skills-index; do
