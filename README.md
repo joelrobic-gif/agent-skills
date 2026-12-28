@@ -37,6 +37,23 @@ Gemini CLI. To turn it off, remove the `protect-md.mjs` entry from `~/.claude/se
 
 Test: `node --test tests/protect-md.test.mjs`
 
+## Nightly skills
+
+A scheduled Claude session looks for new public skills each night. `nightly/intake.mjs` decides what may be added without a
+person: text-only skills with an open license, from a known vendor or a repo with 500+ stars that is 60+ days old, with no
+commands, downloads, keys, spending, hidden text or attempts to change an agent's instructions. Anything else is held
+for the owner or rejected. At most 2 a night and 25 in total, because Codex drops skills off the end of a long list.
+The checks are patterns, not proof, so the session also reads every file before installing.
+
+Each added skill keeps its license and a `.source.json` with the repo and exact commit. Already evaluated repos are in
+`nightly/seen.json`. New cloud sessions get the skills when `install.sh` runs.
+
+```bash
+node nightly/intake.mjs status          # what was added, from where
+node nightly/intake.mjs remove NAME     # undo one, then commit
+node --test tests/intake.test.mjs
+```
+
 ## Requirements for rendering
 
 FFmpeg, Node.js with Playwright and Chromium. Optional: `rembg` (`uv tool install "rembg[cpu,cli]"`) to put text
