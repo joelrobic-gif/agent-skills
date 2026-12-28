@@ -1,1 +1,154 @@
-{}
+{
+  "anthropics/knowledge-work-plugins/legal/skills/triage-nda": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "path": "legal/skills/triage-nda",
+    "date": "2026-12-28",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "verdict": "skip",
+    "reason": "overlaps installed contract-review; gate also holds it"
+  },
+  "anthropics/knowledge-work-plugins/legal/skills/review-contract": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "path": "legal/skills/review-contract",
+    "date": "2026-12-28",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "verdict": "skip",
+    "reason": "overlaps installed contract-review; description only"
+  },
+  "anthropics/knowledge-work-plugins/data/skills/validate-data": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "path": "data/skills/validate-data",
+    "date": "2026-12-28",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "verdict": "skip",
+    "reason": "gate passed; generic checklist, below the quality bar"
+  },
+  "anthropics/knowledge-work-plugins/data/skills/statistical-analysis": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "path": "data/skills/statistical-analysis",
+    "date": "2026-12-28",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "verdict": "skip",
+    "reason": "generic; description only"
+  },
+  "anthropics/knowledge-work-plugins/bio-research/skills/scientific-problem-selection": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "path": "bio-research/skills/scientific-problem-selection",
+    "date": "2026-12-28",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "verdict": "skip",
+    "reason": "narrow use; description only"
+  },
+  "anthropics/knowledge-work-plugins/sales/skills/competitive-intelligence": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "path": "sales/skills/competitive-intelligence",
+    "date": "2026-12-28",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "verdict": "skip",
+    "reason": "overlaps installed skills; description only"
+  },
+  "tradermonty/claude-trading-skills/skills/backtest-expert": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/backtest-expert",
+    "date": "2026-12-28",
+    "commit": "bb99b25cc901c7cdfbe4e4b42fd1929903c86119",
+    "verdict": "skip",
+    "reason": "gate holds it; ships scripts, auditor is stronger"
+  },
+  "tradermonty/claude-trading-skills/skills/lookahead-bias-tester": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/lookahead-bias-tester",
+    "date": "2026-12-28",
+    "commit": "bb99b25cc901c7cdfbe4e4b42fd1929903c86119",
+    "verdict": "skip",
+    "reason": "ships scripts, narrow; description only"
+  },
+  "tradermonty/claude-trading-skills/skills/trading-strategy-auditor": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/trading-strategy-auditor",
+    "date": "2026-12-28",
+    "commit": "bb99b25cc901c7cdfbe4e4b42fd1929903c86119",
+    "verdict": "hold",
+    "reason": "107 files with scripts, over size limits"
+  },
+  "tradermonty/claude-trading-skills/skills/forward-test-designer": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/forward-test-designer",
+    "date": "2026-12-28",
+    "commit": "bb99b25cc901c7cdfbe4e4b42fd1929903c86119",
+    "verdict": "skip",
+    "reason": "gate holds it; ships scripts, needs sibling skills"
+  },
+  "tradermonty/claude-trading-skills/skills/strategy-ablation-analyzer": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/strategy-ablation-analyzer",
+    "date": "2026-12-28",
+    "commit": "bb99b25cc901c7cdfbe4e4b42fd1929903c86119",
+    "verdict": "skip",
+    "reason": "ships scripts, narrow; description only"
+  },
+  "tradermonty/claude-trading-skills/skills/quant-method-selector": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/quant-method-selector",
+    "date": "2026-12-28",
+    "commit": "bb99b25cc901c7cdfbe4e4b42fd1929903c86119",
+    "verdict": "skip",
+    "reason": "not plain text only; description only"
+  },
+  "K-Dense-AI/scientific-agent-skills/skills/database-lookup": {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/database-lookup",
+    "date": "2026-12-28",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "verdict": "hold",
+    "reason": "83 files, self-granted shell access, optional API keys"
+  },
+  "K-Dense-AI/scientific-agent-skills/skills/market-research-reports": {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/market-research-reports",
+    "date": "2026-12-28",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "verdict": "skip",
+    "reason": "gate holds it; ships scripts, overlaps installed skills"
+  },
+  "K-Dense-AI/scientific-agent-skills/skills/scientific-critical-thinking": {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/scientific-critical-thinking",
+    "date": "2026-12-28",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "verdict": "skip",
+    "reason": "generic; description only"
+  },
+  "K-Dense-AI/scientific-agent-skills/skills/pkpd-modeling": {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/pkpd-modeling",
+    "date": "2026-12-28",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "verdict": "skip",
+    "reason": "ships scripts, specialist; description only"
+  },
+  "K-Dense-AI/scientific-agent-skills/skills/clinical-reports": {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/clinical-reports",
+    "date": "2026-12-28",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "verdict": "skip",
+    "reason": "ships scripts, narrow; description only"
+  },
+  "K-Dense-AI/scientific-agent-skills/skills/paper-lookup": {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/paper-lookup",
+    "date": "2026-12-28",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "verdict": "skip",
+    "reason": "self-granted shell access; description only"
+  },
+  "kajisho5/ffmpeg-skill/skills/ffmpeg-skill": {
+    "repo": "kajisho5/ffmpeg-skill",
+    "path": "skills/ffmpeg-skill",
+    "date": "2026-12-28",
+    "commit": "460e629b2ea5d05c994832a38bfd47029c813697",
+    "verdict": "skip",
+    "reason": "overlaps installed video skills; description only"
+  }
+}
