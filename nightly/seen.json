@@ -150,5 +150,93 @@
     "commit": "460e629b2ea5d05c994832a38bfd47029c813697",
     "verdict": "skip",
     "reason": "overlaps installed video skills; description only"
+  },
+  "anthropics/life-sciences/asset-comps": {
+    "repo": "anthropics/life-sciences",
+    "path": "asset-comps",
+    "date": "2026-12-29",
+    "commit": "1d57d6e000365c9b15a8b8934a0d8fbe2f55b0de",
+    "verdict": "reject",
+    "reason": "gate: quotes an injection phrase as a warning, likely false alarm; downloads PDFs"
+  },
+  "anthropics/life-sciences/clinical-trial-forecast": {
+    "repo": "anthropics/life-sciences",
+    "path": "clinical-trial-forecast",
+    "date": "2026-12-29",
+    "commit": "1d57d6e000365c9b15a8b8934a0d8fbe2f55b0de",
+    "verdict": "skip",
+    "reason": "gate holds it; ships scripts, needs a different app"
+  },
+  "anthropics/life-sciences/clinical-trial-protocol-skill": {
+    "repo": "anthropics/life-sciences",
+    "path": "clinical-trial-protocol-skill",
+    "date": "2026-12-29",
+    "commit": "1d57d6e000365c9b15a8b8934a0d8fbe2f55b0de",
+    "verdict": "skip",
+    "reason": "gate holds it; ships scripts, narrow"
+  },
+  "cloudflare/skills/skills/workers-best-practices": {
+    "repo": "cloudflare/skills",
+    "path": "skills/workers-best-practices",
+    "date": "2026-12-29",
+    "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "verdict": "hold",
+    "reason": "mentions secrets and tokens; text read in full, looks sound"
+  },
+  "cloudflare/skills/skills/durable-objects": {
+    "repo": "cloudflare/skills",
+    "path": "skills/durable-objects",
+    "date": "2026-12-29",
+    "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "verdict": "skip",
+    "reason": "gate holds it; narrow"
+  },
+  "cloudflare/skills/skills/workers-development": {
+    "repo": "cloudflare/skills",
+    "path": "skills/workers-development",
+    "date": "2026-12-29",
+    "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "verdict": "skip",
+    "reason": "gate holds it; thin"
+  },
+  "cloudflare/skills/skills/workers-profiling": {
+    "repo": "cloudflare/skills",
+    "path": "skills/workers-profiling",
+    "date": "2026-12-29",
+    "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "verdict": "skip",
+    "reason": "gate holds it; narrow"
+  },
+  "cloudflare/skills/skills/wrangler": {
+    "repo": "cloudflare/skills",
+    "path": "skills/wrangler",
+    "date": "2026-12-29",
+    "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "verdict": "skip",
+    "reason": "gate holds it; can deploy"
+  },
+  "cloudflare/skills/skills/cloudflare": {
+    "repo": "cloudflare/skills",
+    "path": "skills/cloudflare",
+    "date": "2026-12-29",
+    "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "verdict": "skip",
+    "reason": "gate holds it; 130 files"
+  },
+  "cloudflare/skills/skills/web-perf": {
+    "repo": "cloudflare/skills",
+    "path": "skills/web-perf",
+    "date": "2026-12-29",
+    "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "verdict": "skip",
+    "reason": "gate holds it; overlaps installed performance skills"
+  },
+  "microsoft/playwright-cli/skills/playwright-cli": {
+    "repo": "microsoft/playwright-cli",
+    "path": "skills/playwright-cli",
+    "date": "2026-12-29",
+    "commit": "030f1f2d2e9462631507ec8a4957d79d5f9ae5c5",
+    "verdict": "skip",
+    "reason": "gate holds it; grants itself tools, overlaps installed browser tools"
   }
 }
