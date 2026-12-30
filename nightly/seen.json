@@ -238,5 +238,117 @@
     "commit": "030f1f2d2e9462631507ec8a4957d79d5f9ae5c5",
     "verdict": "skip",
     "reason": "gate holds it; grants itself tools, overlaps installed browser tools"
+  },
+  "anthropics/claude-for-legal/commercial-legal/skills/amendment-history": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "commercial-legal/skills/amendment-history",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "hold",
+    "reason": "refers to an agent instruction file; text read in full, works mostly alone"
+  },
+  "anthropics/claude-for-legal/ip-legal/skills/ip-clause-review": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "ip-legal/skills/ip-clause-review",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; stops without its parent plugin setup"
+  },
+  "anthropics/claude-for-legal/ip-legal/skills/fto-triage": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "ip-legal/skills/fto-triage",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; part of a larger plugin, not read in full"
+  },
+  "anthropics/claude-for-legal/corporate-legal/skills/diligence-issue-extraction": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "corporate-legal/skills/diligence-issue-extraction",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; part of a larger plugin, not read in full"
+  },
+  "anthropics/claude-for-legal/corporate-legal/skills/deal-team-summary": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "corporate-legal/skills/deal-team-summary",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; part of a larger plugin, not read in full"
+  },
+  "anthropics/claude-for-legal/corporate-legal/skills/tabular-review": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "corporate-legal/skills/tabular-review",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; part of a larger plugin, not read in full"
+  },
+  "anthropics/claude-for-legal/regulatory-legal/skills/policy-diff": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "regulatory-legal/skills/policy-diff",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; needs its parent plugin setup"
+  },
+  "anthropics/claude-for-legal/regulatory-legal/skills/reg-feed-watcher": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "regulatory-legal/skills/reg-feed-watcher",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; needs its parent plugin setup"
+  },
+  "anthropics/claude-for-legal/commercial-legal/skills/nda-review": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "commercial-legal/skills/nda-review",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; overlaps installed contract-review"
+  },
+  "JamesDimachkie/make-the-film/skills/make-the-film": {
+    "repo": "JamesDimachkie/make-the-film",
+    "path": "skills/make-the-film",
+    "date": "2026-12-30",
+    "commit": "18052c9c516e76eda87ab2a2f76941ecb3ae00d3",
+    "verdict": "hold",
+    "reason": "repo is 31 days old, needs 60; text read in full, looks sound"
+  },
+  "openai/plugins/plugins/life-science-research/skills/clinicaltrials-skill": {
+    "repo": "openai/plugins",
+    "path": "plugins/life-science-research/skills/clinicaltrials-skill",
+    "date": "2026-12-30",
+    "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+    "verdict": "reject",
+    "reason": "no license file; ships a script"
+  },
+  "openai/plugins/plugins/data-analytics/skills/market-sizing": {
+    "repo": "openai/plugins",
+    "path": "plugins/data-analytics/skills/market-sizing",
+    "date": "2026-12-30",
+    "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+    "verdict": "reject",
+    "reason": "no license file"
+  },
+  "openai/plugins/plugins/public-equity-investing/skills/event-driven-analyzer": {
+    "repo": "openai/plugins",
+    "path": "plugins/public-equity-investing/skills/event-driven-analyzer",
+    "date": "2026-12-30",
+    "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+    "verdict": "reject",
+    "reason": "no license file"
+  },
+  "openai/plugins/plugins/public-equity-investing/skills/portfolio-risk-management": {
+    "repo": "openai/plugins",
+    "path": "plugins/public-equity-investing/skills/portfolio-risk-management",
+    "date": "2026-12-30",
+    "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+    "verdict": "reject",
+    "reason": "no license file"
   }
 }
