@@ -350,5 +350,61 @@
     "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
     "verdict": "reject",
     "reason": "no license file"
+  },
+  "cbrock84/headcount/plugins/corporate-strategy/skills/mergers-and-acquisitions": {
+    "repo": "cbrock84/headcount",
+    "path": "plugins/corporate-strategy/skills/mergers-and-acquisitions",
+    "date": "2026-12-31",
+    "commit": "c2eca3d9161c76da7769a821add87e3637345d46",
+    "verdict": "skip",
+    "reason": "general advice, below the quality bar; gate would hold it"
+  },
+  "cbrock84/headcount/plugins/legal-risk/skills/intellectual-property": {
+    "repo": "cbrock84/headcount",
+    "path": "plugins/legal-risk/skills/intellectual-property",
+    "date": "2026-12-31",
+    "commit": "c2eca3d9161c76da7769a821add87e3637345d46",
+    "verdict": "skip",
+    "reason": "general advice, below the quality bar; gate would hold it"
+  },
+  "github/awesome-copilot/skills/playwright-generate-test": {
+    "repo": "github/awesome-copilot",
+    "path": "skills/playwright-generate-test",
+    "date": "2026-12-31",
+    "commit": "a76e5d427864407dd014a49602153da65083da3e",
+    "verdict": "skip",
+    "reason": "a few lines, adds little to installed testing tools"
+  },
+  "github/awesome-copilot/skills/test-gap-audit": {
+    "repo": "github/awesome-copilot",
+    "path": "skills/test-gap-audit",
+    "date": "2026-12-31",
+    "commit": "a76e5d427864407dd014a49602153da65083da3e",
+    "verdict": "skip",
+    "reason": "good but overlaps installed test review tools; gate would hold it"
+  },
+  "charlie947/motion-graphics-skills/skills/reference-to-motion": {
+    "repo": "charlie947/motion-graphics-skills",
+    "path": "skills/reference-to-motion",
+    "date": "2026-12-31",
+    "commit": "d99fc1b353532f2384d93a1441337d4d41384a3b",
+    "verdict": "skip",
+    "reason": "writes prompts for another app, overlaps installed video skills"
+  },
+  "charlie947/motion-graphics-skills/skills/reel-export": {
+    "repo": "charlie947/motion-graphics-skills",
+    "path": "skills/reel-export",
+    "date": "2026-12-31",
+    "commit": "d99fc1b353532f2384d93a1441337d4d41384a3b",
+    "verdict": "skip",
+    "reason": "overlaps installed video skills; description only"
+  },
+  "charlie947/motion-graphics-skills/skills/motion-brief-writer": {
+    "repo": "charlie947/motion-graphics-skills",
+    "path": "skills/motion-brief-writer",
+    "date": "2026-12-31",
+    "commit": "d99fc1b353532f2384d93a1441337d4d41384a3b",
+    "verdict": "skip",
+    "reason": "overlaps installed video skills; description only"
   }
 }
