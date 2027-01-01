@@ -406,5 +406,77 @@
     "commit": "d99fc1b353532f2384d93a1441337d4d41384a3b",
     "verdict": "skip",
     "reason": "overlaps installed video skills; description only"
+  },
+  "wshobson/agents/plugins/motion-design/skills/shot-sheet-qc": {
+    "repo": "wshobson/agents",
+    "path": "plugins/motion-design/skills/shot-sheet-qc",
+    "date": "2027-01-01",
+    "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+    "verdict": "skip",
+    "reason": "well made, but overlaps installed video review steps"
+  },
+  "wshobson/agents/plugins/quantitative-trading/skills/forecast-audit": {
+    "repo": "wshobson/agents",
+    "path": "plugins/quantitative-trading/skills/forecast-audit",
+    "date": "2027-01-01",
+    "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+    "verdict": "skip",
+    "reason": "sound but too narrow to use often"
+  },
+  "wshobson/agents/plugins/quantitative-trading/skills/risk-metrics-calculation": {
+    "repo": "wshobson/agents",
+    "path": "plugins/quantitative-trading/skills/risk-metrics-calculation",
+    "date": "2027-01-01",
+    "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+    "verdict": "skip",
+    "reason": "generic textbook code"
+  },
+  "wshobson/agents/plugins/quantitative-trading/skills/backtesting-frameworks": {
+    "repo": "wshobson/agents",
+    "path": "plugins/quantitative-trading/skills/backtesting-frameworks",
+    "date": "2027-01-01",
+    "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+    "verdict": "skip",
+    "reason": "generic textbook code"
+  },
+  "alirezarezvani/claude-skills/compliance-os/skills/fda-qsr-audit-prep": {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "compliance-os/skills/fda-qsr-audit-prep",
+    "date": "2027-01-01",
+    "commit": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
+    "verdict": "skip",
+    "reason": "device quality audits only"
+  },
+  "alirezarezvani/claude-skills/ra-qm-team/skills/fda-consultant-specialist": {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "ra-qm-team/skills/fda-consultant-specialist",
+    "date": "2027-01-01",
+    "commit": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
+    "verdict": "skip",
+    "reason": "medical devices only"
+  },
+  "alirezarezvani/claude-skills/ra-qm-team/skills/regulatory-affairs-head": {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "ra-qm-team/skills/regulatory-affairs-head",
+    "date": "2027-01-01",
+    "commit": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
+    "verdict": "skip",
+    "reason": "medical devices only"
+  },
+  "alirezarezvani/claude-skills/c-level-agents/skills/gc-review": {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "c-level-agents/skills/gc-review",
+    "date": "2027-01-01",
+    "commit": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
+    "verdict": "skip",
+    "reason": "short question list, overlaps installed contract review"
+  },
+  "alirezarezvani/claude-skills/commercial/skills/partnerships-architect": {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "commercial/skills/partnerships-architect",
+    "date": "2027-01-01",
+    "commit": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
+    "verdict": "skip",
+    "reason": "software channel partners, runs its own scripts"
   }
 }
