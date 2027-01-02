@@ -478,5 +478,61 @@
     "commit": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
     "verdict": "skip",
     "reason": "software channel partners, runs its own scripts"
+  },
+  "phuryn/product-engineering/ai-shipping/skills/intended-vs-implemented": {
+    "repo": "phuryn/product-engineering",
+    "path": "ai-shipping/skills/intended-vs-implemented",
+    "date": "2027-01-02",
+    "commit": "4ce6a8fae06a573b6319f26ebbbcb4bb41e1c577",
+    "verdict": "skip",
+    "reason": "leans on sibling skills, overlaps installed security review"
+  },
+  "phuryn/product-engineering/product/skills/competitor-analysis": {
+    "repo": "phuryn/product-engineering",
+    "path": "product/skills/competitor-analysis",
+    "date": "2027-01-02",
+    "commit": "4ce6a8fae06a573b6319f26ebbbcb4bb41e1c577",
+    "verdict": "skip",
+    "reason": "overlaps installed competitive analysis"
+  },
+  "tradermonty/claude-trading-skills/skills/start-date-risk-analyzer": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/start-date-risk-analyzer",
+    "date": "2027-01-02",
+    "commit": "e8aa8a0bf44ded425db765576749cd21aa31bf52",
+    "verdict": "skip",
+    "reason": "runs its own scripts, too narrow to use often"
+  },
+  "tradermonty/claude-trading-skills/skills/strategy-robustness-tester": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/strategy-robustness-tester",
+    "date": "2027-01-02",
+    "commit": "e8aa8a0bf44ded425db765576749cd21aa31bf52",
+    "verdict": "skip",
+    "reason": "runs its own scripts, overlaps the auditor already held"
+  },
+  "scenario-labs/skills/skills/scenario-kinetic-film": {
+    "repo": "scenario-labs/skills",
+    "path": "skills/scenario-kinetic-film",
+    "date": "2027-01-02",
+    "commit": "2d4ec562de558e842ce229133c85c05ec040d484",
+    "verdict": "skip",
+    "reason": "tied to an outside media service"
+  },
+  "google/skills/skills": {
+    "repo": "google/skills",
+    "path": "skills",
+    "date": "2027-01-02",
+    "commit": "6b178b3d204f26def0ba36df99090e288b3ed469",
+    "verdict": "skip",
+    "reason": "Google product skills only"
+  },
+  "quant-sentiment-ai/claude-equity-research/.": {
+    "repo": "quant-sentiment-ai/claude-equity-research",
+    "path": ".",
+    "date": "2027-01-02",
+    "commit": "ff6440f4b63604c4295655915cf1fa23f8abdf02",
+    "verdict": "skip",
+    "reason": "no skill files, overlaps installed equity research"
   }
 }
