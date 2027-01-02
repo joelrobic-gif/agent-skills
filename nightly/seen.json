@@ -1,0 +1,538 @@
+{
+  "anthropics/knowledge-work-plugins/legal/skills/triage-nda": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "path": "legal/skills/triage-nda",
+    "date": "2026-12-28",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "verdict": "skip",
+    "reason": "overlaps installed contract-review; gate also holds it"
+  },
+  "anthropics/knowledge-work-plugins/legal/skills/review-contract": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "path": "legal/skills/review-contract",
+    "date": "2026-12-28",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "verdict": "skip",
+    "reason": "overlaps installed contract-review; description only"
+  },
+  "anthropics/knowledge-work-plugins/data/skills/validate-data": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "path": "data/skills/validate-data",
+    "date": "2026-12-28",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "verdict": "skip",
+    "reason": "gate passed; generic checklist, below the quality bar"
+  },
+  "anthropics/knowledge-work-plugins/data/skills/statistical-analysis": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "path": "data/skills/statistical-analysis",
+    "date": "2026-12-28",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "verdict": "skip",
+    "reason": "generic; description only"
+  },
+  "anthropics/knowledge-work-plugins/bio-research/skills/scientific-problem-selection": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "path": "bio-research/skills/scientific-problem-selection",
+    "date": "2026-12-28",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "verdict": "skip",
+    "reason": "narrow use; description only"
+  },
+  "anthropics/knowledge-work-plugins/sales/skills/competitive-intelligence": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "path": "sales/skills/competitive-intelligence",
+    "date": "2026-12-28",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "verdict": "skip",
+    "reason": "overlaps installed skills; description only"
+  },
+  "tradermonty/claude-trading-skills/skills/backtest-expert": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/backtest-expert",
+    "date": "2026-12-28",
+    "commit": "bb99b25cc901c7cdfbe4e4b42fd1929903c86119",
+    "verdict": "skip",
+    "reason": "gate holds it; ships scripts, auditor is stronger"
+  },
+  "tradermonty/claude-trading-skills/skills/lookahead-bias-tester": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/lookahead-bias-tester",
+    "date": "2026-12-28",
+    "commit": "bb99b25cc901c7cdfbe4e4b42fd1929903c86119",
+    "verdict": "skip",
+    "reason": "ships scripts, narrow; description only"
+  },
+  "tradermonty/claude-trading-skills/skills/trading-strategy-auditor": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/trading-strategy-auditor",
+    "date": "2026-12-28",
+    "commit": "bb99b25cc901c7cdfbe4e4b42fd1929903c86119",
+    "verdict": "hold",
+    "reason": "107 files with scripts, over size limits"
+  },
+  "tradermonty/claude-trading-skills/skills/forward-test-designer": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/forward-test-designer",
+    "date": "2026-12-28",
+    "commit": "bb99b25cc901c7cdfbe4e4b42fd1929903c86119",
+    "verdict": "skip",
+    "reason": "gate holds it; ships scripts, needs sibling skills"
+  },
+  "tradermonty/claude-trading-skills/skills/strategy-ablation-analyzer": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/strategy-ablation-analyzer",
+    "date": "2026-12-28",
+    "commit": "bb99b25cc901c7cdfbe4e4b42fd1929903c86119",
+    "verdict": "skip",
+    "reason": "ships scripts, narrow; description only"
+  },
+  "tradermonty/claude-trading-skills/skills/quant-method-selector": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/quant-method-selector",
+    "date": "2026-12-28",
+    "commit": "bb99b25cc901c7cdfbe4e4b42fd1929903c86119",
+    "verdict": "skip",
+    "reason": "not plain text only; description only"
+  },
+  "K-Dense-AI/scientific-agent-skills/skills/database-lookup": {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/database-lookup",
+    "date": "2026-12-28",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "verdict": "hold",
+    "reason": "83 files, self-granted shell access, optional API keys"
+  },
+  "K-Dense-AI/scientific-agent-skills/skills/market-research-reports": {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/market-research-reports",
+    "date": "2026-12-28",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "verdict": "skip",
+    "reason": "gate holds it; ships scripts, overlaps installed skills"
+  },
+  "K-Dense-AI/scientific-agent-skills/skills/scientific-critical-thinking": {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/scientific-critical-thinking",
+    "date": "2026-12-28",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "verdict": "skip",
+    "reason": "generic; description only"
+  },
+  "K-Dense-AI/scientific-agent-skills/skills/pkpd-modeling": {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/pkpd-modeling",
+    "date": "2026-12-28",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "verdict": "skip",
+    "reason": "ships scripts, specialist; description only"
+  },
+  "K-Dense-AI/scientific-agent-skills/skills/clinical-reports": {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/clinical-reports",
+    "date": "2026-12-28",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "verdict": "skip",
+    "reason": "ships scripts, narrow; description only"
+  },
+  "K-Dense-AI/scientific-agent-skills/skills/paper-lookup": {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/paper-lookup",
+    "date": "2026-12-28",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "verdict": "skip",
+    "reason": "self-granted shell access; description only"
+  },
+  "kajisho5/ffmpeg-skill/skills/ffmpeg-skill": {
+    "repo": "kajisho5/ffmpeg-skill",
+    "path": "skills/ffmpeg-skill",
+    "date": "2026-12-28",
+    "commit": "460e629b2ea5d05c994832a38bfd47029c813697",
+    "verdict": "skip",
+    "reason": "overlaps installed video skills; description only"
+  },
+  "anthropics/life-sciences/asset-comps": {
+    "repo": "anthropics/life-sciences",
+    "path": "asset-comps",
+    "date": "2026-12-29",
+    "commit": "1d57d6e000365c9b15a8b8934a0d8fbe2f55b0de",
+    "verdict": "reject",
+    "reason": "gate: quotes an injection phrase as a warning, likely false alarm; downloads PDFs"
+  },
+  "anthropics/life-sciences/clinical-trial-forecast": {
+    "repo": "anthropics/life-sciences",
+    "path": "clinical-trial-forecast",
+    "date": "2026-12-29",
+    "commit": "1d57d6e000365c9b15a8b8934a0d8fbe2f55b0de",
+    "verdict": "skip",
+    "reason": "gate holds it; ships scripts, needs a different app"
+  },
+  "anthropics/life-sciences/clinical-trial-protocol-skill": {
+    "repo": "anthropics/life-sciences",
+    "path": "clinical-trial-protocol-skill",
+    "date": "2026-12-29",
+    "commit": "1d57d6e000365c9b15a8b8934a0d8fbe2f55b0de",
+    "verdict": "skip",
+    "reason": "gate holds it; ships scripts, narrow"
+  },
+  "cloudflare/skills/skills/workers-best-practices": {
+    "repo": "cloudflare/skills",
+    "path": "skills/workers-best-practices",
+    "date": "2026-12-29",
+    "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "verdict": "hold",
+    "reason": "mentions secrets and tokens; text read in full, looks sound"
+  },
+  "cloudflare/skills/skills/durable-objects": {
+    "repo": "cloudflare/skills",
+    "path": "skills/durable-objects",
+    "date": "2026-12-29",
+    "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "verdict": "skip",
+    "reason": "gate holds it; narrow"
+  },
+  "cloudflare/skills/skills/workers-development": {
+    "repo": "cloudflare/skills",
+    "path": "skills/workers-development",
+    "date": "2026-12-29",
+    "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "verdict": "skip",
+    "reason": "gate holds it; thin"
+  },
+  "cloudflare/skills/skills/workers-profiling": {
+    "repo": "cloudflare/skills",
+    "path": "skills/workers-profiling",
+    "date": "2026-12-29",
+    "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "verdict": "skip",
+    "reason": "gate holds it; narrow"
+  },
+  "cloudflare/skills/skills/wrangler": {
+    "repo": "cloudflare/skills",
+    "path": "skills/wrangler",
+    "date": "2026-12-29",
+    "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "verdict": "skip",
+    "reason": "gate holds it; can deploy"
+  },
+  "cloudflare/skills/skills/cloudflare": {
+    "repo": "cloudflare/skills",
+    "path": "skills/cloudflare",
+    "date": "2026-12-29",
+    "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "verdict": "skip",
+    "reason": "gate holds it; 130 files"
+  },
+  "cloudflare/skills/skills/web-perf": {
+    "repo": "cloudflare/skills",
+    "path": "skills/web-perf",
+    "date": "2026-12-29",
+    "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "verdict": "skip",
+    "reason": "gate holds it; overlaps installed performance skills"
+  },
+  "microsoft/playwright-cli/skills/playwright-cli": {
+    "repo": "microsoft/playwright-cli",
+    "path": "skills/playwright-cli",
+    "date": "2026-12-29",
+    "commit": "030f1f2d2e9462631507ec8a4957d79d5f9ae5c5",
+    "verdict": "skip",
+    "reason": "gate holds it; grants itself tools, overlaps installed browser tools"
+  },
+  "anthropics/claude-for-legal/commercial-legal/skills/amendment-history": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "commercial-legal/skills/amendment-history",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "hold",
+    "reason": "refers to an agent instruction file; text read in full, works mostly alone"
+  },
+  "anthropics/claude-for-legal/ip-legal/skills/ip-clause-review": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "ip-legal/skills/ip-clause-review",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; stops without its parent plugin setup"
+  },
+  "anthropics/claude-for-legal/ip-legal/skills/fto-triage": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "ip-legal/skills/fto-triage",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; part of a larger plugin, not read in full"
+  },
+  "anthropics/claude-for-legal/corporate-legal/skills/diligence-issue-extraction": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "corporate-legal/skills/diligence-issue-extraction",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; part of a larger plugin, not read in full"
+  },
+  "anthropics/claude-for-legal/corporate-legal/skills/deal-team-summary": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "corporate-legal/skills/deal-team-summary",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; part of a larger plugin, not read in full"
+  },
+  "anthropics/claude-for-legal/corporate-legal/skills/tabular-review": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "corporate-legal/skills/tabular-review",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; part of a larger plugin, not read in full"
+  },
+  "anthropics/claude-for-legal/regulatory-legal/skills/policy-diff": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "regulatory-legal/skills/policy-diff",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; needs its parent plugin setup"
+  },
+  "anthropics/claude-for-legal/regulatory-legal/skills/reg-feed-watcher": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "regulatory-legal/skills/reg-feed-watcher",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; needs its parent plugin setup"
+  },
+  "anthropics/claude-for-legal/commercial-legal/skills/nda-review": {
+    "repo": "anthropics/claude-for-legal",
+    "path": "commercial-legal/skills/nda-review",
+    "date": "2026-12-30",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "verdict": "skip",
+    "reason": "gate holds it; overlaps installed contract-review"
+  },
+  "JamesDimachkie/make-the-film/skills/make-the-film": {
+    "repo": "JamesDimachkie/make-the-film",
+    "path": "skills/make-the-film",
+    "date": "2026-12-30",
+    "commit": "18052c9c516e76eda87ab2a2f76941ecb3ae00d3",
+    "verdict": "hold",
+    "reason": "repo is 31 days old, needs 60; text read in full, looks sound"
+  },
+  "openai/plugins/plugins/life-science-research/skills/clinicaltrials-skill": {
+    "repo": "openai/plugins",
+    "path": "plugins/life-science-research/skills/clinicaltrials-skill",
+    "date": "2026-12-30",
+    "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+    "verdict": "reject",
+    "reason": "no license file; ships a script"
+  },
+  "openai/plugins/plugins/data-analytics/skills/market-sizing": {
+    "repo": "openai/plugins",
+    "path": "plugins/data-analytics/skills/market-sizing",
+    "date": "2026-12-30",
+    "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+    "verdict": "reject",
+    "reason": "no license file"
+  },
+  "openai/plugins/plugins/public-equity-investing/skills/event-driven-analyzer": {
+    "repo": "openai/plugins",
+    "path": "plugins/public-equity-investing/skills/event-driven-analyzer",
+    "date": "2026-12-30",
+    "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+    "verdict": "reject",
+    "reason": "no license file"
+  },
+  "openai/plugins/plugins/public-equity-investing/skills/portfolio-risk-management": {
+    "repo": "openai/plugins",
+    "path": "plugins/public-equity-investing/skills/portfolio-risk-management",
+    "date": "2026-12-30",
+    "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+    "verdict": "reject",
+    "reason": "no license file"
+  },
+  "cbrock84/headcount/plugins/corporate-strategy/skills/mergers-and-acquisitions": {
+    "repo": "cbrock84/headcount",
+    "path": "plugins/corporate-strategy/skills/mergers-and-acquisitions",
+    "date": "2026-12-31",
+    "commit": "c2eca3d9161c76da7769a821add87e3637345d46",
+    "verdict": "skip",
+    "reason": "general advice, below the quality bar; gate would hold it"
+  },
+  "cbrock84/headcount/plugins/legal-risk/skills/intellectual-property": {
+    "repo": "cbrock84/headcount",
+    "path": "plugins/legal-risk/skills/intellectual-property",
+    "date": "2026-12-31",
+    "commit": "c2eca3d9161c76da7769a821add87e3637345d46",
+    "verdict": "skip",
+    "reason": "general advice, below the quality bar; gate would hold it"
+  },
+  "github/awesome-copilot/skills/playwright-generate-test": {
+    "repo": "github/awesome-copilot",
+    "path": "skills/playwright-generate-test",
+    "date": "2026-12-31",
+    "commit": "a76e5d427864407dd014a49602153da65083da3e",
+    "verdict": "skip",
+    "reason": "a few lines, adds little to installed testing tools"
+  },
+  "github/awesome-copilot/skills/test-gap-audit": {
+    "repo": "github/awesome-copilot",
+    "path": "skills/test-gap-audit",
+    "date": "2026-12-31",
+    "commit": "a76e5d427864407dd014a49602153da65083da3e",
+    "verdict": "skip",
+    "reason": "good but overlaps installed test review tools; gate would hold it"
+  },
+  "charlie947/motion-graphics-skills/skills/reference-to-motion": {
+    "repo": "charlie947/motion-graphics-skills",
+    "path": "skills/reference-to-motion",
+    "date": "2026-12-31",
+    "commit": "d99fc1b353532f2384d93a1441337d4d41384a3b",
+    "verdict": "skip",
+    "reason": "writes prompts for another app, overlaps installed video skills"
+  },
+  "charlie947/motion-graphics-skills/skills/reel-export": {
+    "repo": "charlie947/motion-graphics-skills",
+    "path": "skills/reel-export",
+    "date": "2026-12-31",
+    "commit": "d99fc1b353532f2384d93a1441337d4d41384a3b",
+    "verdict": "skip",
+    "reason": "overlaps installed video skills; description only"
+  },
+  "charlie947/motion-graphics-skills/skills/motion-brief-writer": {
+    "repo": "charlie947/motion-graphics-skills",
+    "path": "skills/motion-brief-writer",
+    "date": "2026-12-31",
+    "commit": "d99fc1b353532f2384d93a1441337d4d41384a3b",
+    "verdict": "skip",
+    "reason": "overlaps installed video skills; description only"
+  },
+  "wshobson/agents/plugins/motion-design/skills/shot-sheet-qc": {
+    "repo": "wshobson/agents",
+    "path": "plugins/motion-design/skills/shot-sheet-qc",
+    "date": "2027-01-01",
+    "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+    "verdict": "skip",
+    "reason": "well made, but overlaps installed video review steps"
+  },
+  "wshobson/agents/plugins/quantitative-trading/skills/forecast-audit": {
+    "repo": "wshobson/agents",
+    "path": "plugins/quantitative-trading/skills/forecast-audit",
+    "date": "2027-01-01",
+    "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+    "verdict": "skip",
+    "reason": "sound but too narrow to use often"
+  },
+  "wshobson/agents/plugins/quantitative-trading/skills/risk-metrics-calculation": {
+    "repo": "wshobson/agents",
+    "path": "plugins/quantitative-trading/skills/risk-metrics-calculation",
+    "date": "2027-01-01",
+    "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+    "verdict": "skip",
+    "reason": "generic textbook code"
+  },
+  "wshobson/agents/plugins/quantitative-trading/skills/backtesting-frameworks": {
+    "repo": "wshobson/agents",
+    "path": "plugins/quantitative-trading/skills/backtesting-frameworks",
+    "date": "2027-01-01",
+    "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+    "verdict": "skip",
+    "reason": "generic textbook code"
+  },
+  "alirezarezvani/claude-skills/compliance-os/skills/fda-qsr-audit-prep": {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "compliance-os/skills/fda-qsr-audit-prep",
+    "date": "2027-01-01",
+    "commit": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
+    "verdict": "skip",
+    "reason": "device quality audits only"
+  },
+  "alirezarezvani/claude-skills/ra-qm-team/skills/fda-consultant-specialist": {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "ra-qm-team/skills/fda-consultant-specialist",
+    "date": "2027-01-01",
+    "commit": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
+    "verdict": "skip",
+    "reason": "medical devices only"
+  },
+  "alirezarezvani/claude-skills/ra-qm-team/skills/regulatory-affairs-head": {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "ra-qm-team/skills/regulatory-affairs-head",
+    "date": "2027-01-01",
+    "commit": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
+    "verdict": "skip",
+    "reason": "medical devices only"
+  },
+  "alirezarezvani/claude-skills/c-level-agents/skills/gc-review": {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "c-level-agents/skills/gc-review",
+    "date": "2027-01-01",
+    "commit": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
+    "verdict": "skip",
+    "reason": "short question list, overlaps installed contract review"
+  },
+  "alirezarezvani/claude-skills/commercial/skills/partnerships-architect": {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "commercial/skills/partnerships-architect",
+    "date": "2027-01-01",
+    "commit": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
+    "verdict": "skip",
+    "reason": "software channel partners, runs its own scripts"
+  },
+  "phuryn/product-engineering/ai-shipping/skills/intended-vs-implemented": {
+    "repo": "phuryn/product-engineering",
+    "path": "ai-shipping/skills/intended-vs-implemented",
+    "date": "2027-01-02",
+    "commit": "4ce6a8fae06a573b6319f26ebbbcb4bb41e1c577",
+    "verdict": "skip",
+    "reason": "leans on sibling skills, overlaps installed security review"
+  },
+  "phuryn/product-engineering/product/skills/competitor-analysis": {
+    "repo": "phuryn/product-engineering",
+    "path": "product/skills/competitor-analysis",
+    "date": "2027-01-02",
+    "commit": "4ce6a8fae06a573b6319f26ebbbcb4bb41e1c577",
+    "verdict": "skip",
+    "reason": "overlaps installed competitive analysis"
+  },
+  "tradermonty/claude-trading-skills/skills/start-date-risk-analyzer": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/start-date-risk-analyzer",
+    "date": "2027-01-02",
+    "commit": "e8aa8a0bf44ded425db765576749cd21aa31bf52",
+    "verdict": "skip",
+    "reason": "runs its own scripts, too narrow to use often"
+  },
+  "tradermonty/claude-trading-skills/skills/strategy-robustness-tester": {
+    "repo": "tradermonty/claude-trading-skills",
+    "path": "skills/strategy-robustness-tester",
+    "date": "2027-01-02",
+    "commit": "e8aa8a0bf44ded425db765576749cd21aa31bf52",
+    "verdict": "skip",
+    "reason": "runs its own scripts, overlaps the auditor already held"
+  },
+  "scenario-labs/skills/skills/scenario-kinetic-film": {
+    "repo": "scenario-labs/skills",
+    "path": "skills/scenario-kinetic-film",
+    "date": "2027-01-02",
+    "commit": "2d4ec562de558e842ce229133c85c05ec040d484",
+    "verdict": "skip",
+    "reason": "tied to an outside media service"
+  },
+  "google/skills/skills": {
+    "repo": "google/skills",
+    "path": "skills",
+    "date": "2027-01-02",
+    "commit": "6b178b3d204f26def0ba36df99090e288b3ed469",
+    "verdict": "skip",
+    "reason": "Google product skills only"
+  },
+  "quant-sentiment-ai/claude-equity-research/.": {
+    "repo": "quant-sentiment-ai/claude-equity-research",
+    "path": ".",
+    "date": "2027-01-02",
+    "commit": "ff6440f4b63604c4295655915cf1fa23f8abdf02",
+    "verdict": "skip",
+    "reason": "no skill files, overlaps installed equity research"
+  }
+}

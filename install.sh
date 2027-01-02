@@ -55,6 +55,11 @@ devkit(){ # $1 file: one SUPER_DEV_KIT block; drop the older WEB_DESIGN_KIT bloc
   say "  ok   $1 (SUPER_DEV_KIT block)"; }
 say "Skills"
 for s in "$SRC"/skills/*/; do n=$(basename "$s"); put_dir "$s" "$HOME/.claude/skills/$n"; put_dir "$s" "$HOME/.agents/skills/$n"; done
+# A skill the nightly scout installed (.source.json) and later removed from this repo is removed here too. Nothing else is.
+for d in "$HOME"/.claude/skills/*/ "$HOME"/.agents/skills/*/; do
+  [ -L "${d%/}" ] && continue
+  [ -f "$d.$SIG" ] && [ -f "$d.source.json" ] && [ ! -d "$SRC/skills/$(basename "$d")" ] && rm -rf "$d" && say "  gone $d (removed from the nightly list)"
+done
 say "Claude Code commands"
 for f in "$SRC"/commands/*.md; do put_file "$f" "$HOME/.claude/commands/$(basename "$f")"; done
 say "Claude Code sub-agents"
